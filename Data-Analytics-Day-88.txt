@@ -1,0 +1,79 @@
+Machine Learning for Data Analysts
+
+🔹 Lesson 1: Introduction to Machine Learning (ML)
+======================================================
+Summary:
+Machine Learning allows systems to learn patterns from data and make predictions without being explicitly programmed.
+Types of ML:
+-------------
+Supervised Learning: labeled data (e.g., predict sales from past data)
+Unsupervised Learning: unlabeled data (e.g., customer segmentation)
+Reinforcement Learning: learn by feedback (e.g., recommendation systems)
+
+Example:
+Netflix uses ML to recommend movies based on your watch history.
+
+Video: Machine Learning Crash Course – 15 mins
+
+
+🔹 Lesson 2: Regression Analysis
+====================================
+Summary:
+Regression predicts continuous outcomes based on input variables.
+Types:
+---------
+Linear Regression – straight-line relationship
+Multiple Regression – multiple features
+Polynomial Regression – curved relationship
+
+Example:
+Predict housing prices using features like area, location, and number of rooms.
+
+Video: Linear Regression Explained – 12 mins
+
+
+🔹 Lesson 3: Classification Techniques
+===========================================
+Summary:
+Classification predicts categories or labels.
+Algorithms: Logistic Regression, Decision Trees, Random Forest
+Metrics: Accuracy, Precision, Recall, F1-score
+
+Example:
+Email spam detection → classify emails as “Spam” or “Not Spam.”
+
+Video: Classification Models for Beginners – 14 mins
+
+
+🔹 Lesson 4: Model Evaluation
+================================
+Summary:
+After training a model, measure its performance.
+Common methods:
+Train-Test Split
+Cross-validation
+Confusion Matrix, ROC Curve, R² Score
+
+Example:
+A credit score prediction model achieved 92% accuracy using cross-validation.
+
+Video: Model Evaluation in Machine Learning – 10 mins
+
+
+🔹 Lesson 5: Case Study – Predicting Customer Churn
+=====================================================
+Summary:
+Goal → Identify which customers are likely to leave a telecom service.
+Steps:
+---------
+Load customer data
+Clean and preprocess
+Apply classification model
+Evaluate accuracy & visualize churn risk
+
+Example:
+A telecom firm reduced churn by 18% by targeting high-risk users using ML insights.
+
+Video: Customer Churn Prediction Case Study – 20 mins
+
+
